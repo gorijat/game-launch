@@ -1,0 +1,5 @@
+Pravimo kopiju casina
+-Prvo src/app/context/gameContext gde pamti koja igra, koji url, loader 
+-U layout ga ukljucimo tako sto obmotamo children 
+-Sledece je lobby gde imamo listu igara
+-Modal koji iskace kad kliknemo odredjenu igricu iskace bas taj modal 
